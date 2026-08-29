@@ -1,0 +1,85 @@
+Sales Summary Report
+====================
+
+OVERALL SUMMARY (Full DoubleSummaryStatistics)
+  Total Transactions: 30 (count)
+  Total Sales: $22233.81 (sum)
+  Min Sale: $355.00
+  Max Sale: $1199.88
+  Average Sale: $741.13
+
+Total Sales by Region:
+  - NORTH: $4860.00
+  - EAST: $4592.50
+  - WEST: $4524.50
+  - SOUTH: $4387.88
+  - CENTRAL: $3868.93
+
+Average Sale by Category:
+  - ELECTRONICS: $929.98
+  - FURNITURE: $775.00
+  - SPORTS: $770.99
+  - CLOTHING: $657.17
+  - FOOD: $546.00
+
+Top 3 Salespersons:
+  #1 - Diana: $2959.50
+  #2 - Alice: $2860.00
+  #3 - Bob: $2829.88
+
+Monthly Sales Trend:
+  - 2024-01: $2784.43
+  - 2024-02: $3709.00
+  - 2024-03: $3962.38
+  - 2024-04: $3555.00
+  - 2024-05: $4348.00
+  - 2024-06: $3875.00
+
+Region Contribution Percentage:
+  - NORTH: 21.86%
+  - EAST: 20.66%
+  - WEST: 20.35%
+  - SOUTH: 19.74%
+  - CENTRAL: 17.40%
+
+Top Performing Region:
+  NORTH with $4860.00 in sales
+
+Detailed Statistics by Category (All 5 DoubleSummaryStatistics Metrics):
+  CLOTHING:
+    - Count:   6
+    - Sum:     $3943.00
+    - Min:     $355.00
+    - Max:     $800.00
+    - Average: $657.17
+  ELECTRONICS:
+    - Count:   7
+    - Sum:     $6509.88
+    - Min:     $600.00
+    - Max:     $1199.88
+    - Average: $929.98
+  FOOD:
+    - Count:   6
+    - Sum:     $3276.00
+    - Min:     $449.50
+    - Max:     $605.00
+    - Average: $546.00
+  FURNITURE:
+    - Count:   6
+    - Sum:     $4650.00
+    - Min:     $500.00
+    - Max:     $1100.00
+    - Average: $775.00
+  SPORTS:
+    - Count:   5
+    - Sum:     $3854.93
+    - Min:     $629.93
+    - Max:     $960.00
+    - Average: $770.99
+
+Weighted Average Unit Price by Category (Custom Collector):
+  - FURNITURE: $332.14/unit
+  - ELECTRONICS: $125.19/unit
+  - SPORTS: $68.84/unit
+  - CLOTHING: $36.51/unit
+  - FOOD: $6.49/unit

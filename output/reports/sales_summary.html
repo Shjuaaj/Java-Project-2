@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Summary Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #007bff;
+            margin-top: 30px;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+        }
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+        .summary-table {
+            width: 50%;
+        }
+        .data-table {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Sales Summary Report</h1>
+    <section>
+        <h2>Overall Summary</h2>
+        <table class="summary-table">
+            <tr><td>Total Transactions</td><td>30</td></tr>
+            <tr><td>Total Sales</td><td>$22233.81</td></tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Total Sales by Region</h2>
+        <table class="data-table">
+            <thead><tr><th>Region</th><th>Sales</th></tr></thead>
+            <tbody>
+                <tr><td>NORTH</td><td>$4860.00</td></tr>
+                <tr><td>CENTRAL</td><td>$3868.93</td></tr>
+                <tr><td>WEST</td><td>$4524.50</td></tr>
+                <tr><td>SOUTH</td><td>$4387.88</td></tr>
+                <tr><td>EAST</td><td>$4592.50</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Average Sale by Category</h2>
+        <table class="data-table">
+            <thead><tr><th>Category</th><th>Average Sale</th></tr></thead>
+            <tbody>
+                <tr><td>CLOTHING</td><td>$657.17</td></tr>
+                <tr><td>SPORTS</td><td>$770.99</td></tr>
+                <tr><td>FURNITURE</td><td>$775.00</td></tr>
+                <tr><td>ELECTRONICS</td><td>$929.98</td></tr>
+                <tr><td>FOOD</td><td>$546.00</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Top 3 Salespersons</h2>
+        <table class="data-table">
+            <thead><tr><th>Rank</th><th>Salesperson</th><th>Total Sales</th></tr></thead>
+            <tbody>
+                <tr><td>1</td><td>Diana</td><td>$2959.50</td></tr>
+                <tr><td>2</td><td>Alice</td><td>$2860.00</td></tr>
+                <tr><td>3</td><td>Bob</td><td>$2829.88</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Bottom 3 Salespersons</h2>
+        <table class="data-table">
+            <thead><tr><th>Rank</th><th>Salesperson</th><th>Total Sales</th></tr></thead>
+            <tbody>
+                <tr><td>1</td><td>Jack</td><td>$1220.00</td></tr>
+                <tr><td>2</td><td>Grace</td><td>$1558.00</td></tr>
+                <tr><td>3</td><td>Ivy</td><td>$1565.00</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Monthly Sales Trend</h2>
+        <table class="data-table">
+            <thead><tr><th>Month</th><th>Total Sales</th></tr></thead>
+            <tbody>
+                <tr><td>2024-01</td><td>$2784.43</td></tr>
+                <tr><td>2024-02</td><td>$3709.00</td></tr>
+                <tr><td>2024-03</td><td>$3962.38</td></tr>
+                <tr><td>2024-04</td><td>$3555.00</td></tr>
+                <tr><td>2024-05</td><td>$4348.00</td></tr>
+                <tr><td>2024-06</td><td>$3875.00</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Region Contribution Percentage</h2>
+        <table class="data-table">
+            <thead><tr><th>Region</th><th>Percentage</th></tr></thead>
+            <tbody>
+                <tr><td>NORTH</td><td>21.86%</td></tr>
+                <tr><td>CENTRAL</td><td>17.40%</td></tr>
+                <tr><td>WEST</td><td>20.35%</td></tr>
+                <tr><td>SOUTH</td><td>19.74%</td></tr>
+                <tr><td>EAST</td><td>20.66%</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Top Performing Region</h2>
+        <table class="summary-table">
+            <tr><td>NORTH</td><td>$4860.00</td></tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Statistics by Category</h2>
+        <table class="data-table">
+            <thead><tr><th>Category</th><th>Count</th><th>Min</th><th>Average</th><th>Max</th></tr></thead>
+            <tbody>
+                <tr><td>CLOTHING</td><td>6</td><td>$355.00</td><td>$657.17</td><td>$800.00</td></tr>
+                <tr><td>SPORTS</td><td>5</td><td>$629.93</td><td>$770.99</td><td>$960.00</td></tr>
+                <tr><td>FURNITURE</td><td>6</td><td>$500.00</td><td>$775.00</td><td>$1100.00</td></tr>
+                <tr><td>ELECTRONICS</td><td>7</td><td>$600.00</td><td>$929.98</td><td>$1199.88</td></tr>
+                <tr><td>FOOD</td><td>6</td><td>$449.50</td><td>$546.00</td><td>$605.00</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+</div>
+</body>
+</html>
